@@ -1,0 +1,27 @@
+spring:
+  main:
+    web-application-type: none
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/fly_game_boot?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: ${FLYGAME_DB_USER:root}
+    password: ${FLYGAME_DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 5
+      minimum-idle: 1
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:db/schema.sql
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+
+flygame:
+  ui:
+    enabled: true
+
+logging:
+  level:
+    root: warn
