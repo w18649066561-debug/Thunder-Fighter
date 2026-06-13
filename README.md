@@ -1,6 +1,6 @@
 # Thunder Fighter
 
-Spring Boot + MyBatis 重构版雷霆战机。项目启动后先进入账号登录/注册界面，登录成功后进入 Swing 游戏窗口。
+基于Spring Boot + MyBatis 雷霆战机。项目启动后先进入账号登录/注册界面，登录成功后进入 Swing 游戏窗口。
 
 ## 功能
 
